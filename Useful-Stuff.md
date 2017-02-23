@@ -1,0 +1,1 @@
+mpiexec -hosts gpgnode-01,gpgnode-02 ./hello +HdpH nic=p1p1 numProcs=2 startupBackend=TCP startupHost=gpgnode-01 startupPort=8000 -HdpH
